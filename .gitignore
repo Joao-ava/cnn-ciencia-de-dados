@@ -234,3 +234,4 @@ tuning/
 # Checkpoints e métricas do treino final (src/callbacks.py, src/metrics.py)
 models/
 results/
+examples/

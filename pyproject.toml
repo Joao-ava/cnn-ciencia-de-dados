@@ -1,0 +1,22 @@
+[project]
+name = "cnn-ciencia-de-dados"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Joao-ava", email = "ajoao781238@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "jinja2>=3.1.6",
+    "python-multipart>=0.0.34",
+    "tensorflow[and-cuda]>=2.21.0",
+    "uvicorn>=0.55.0",
+]
+
+[project.scripts]
+cnn-ciencia-de-dados = "cnn_ciencia_de_dados:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
