@@ -27,7 +27,7 @@ from src import config
 
 MODEL_PATH = config.PROJECT_ROOT / "models" / "final" / "melhor_modelo.keras"
 
-# Ordem idêntica à usada no treino (`sorted(set(labels))` em src/data_loader.py).
+# Ordem usada no treino src/data_loader.py).
 CLASS_NAMES = [
     "Maçã Saudável (Apple Healthy)", "Maçã Podre (Apple Rotten)",
     "Banana Saudável (Banana Healthy)", "Banana Podre (Banana Rotten)",
